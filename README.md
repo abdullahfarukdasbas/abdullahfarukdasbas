@@ -1,7 +1,7 @@
 # Hi, I'm Abdullah Faruk Daşbaş
 
 2nd-year **Computer Science** student at **Istanbul University**.  
-I enjoy learning by building practical projects from scratch — exploring web development, game programming, and core software engineering along the way.
+I enjoy learning by designing and shipping practical projects — exploring web development, game programming, and core software engineering along the way.
 
 ---
 
