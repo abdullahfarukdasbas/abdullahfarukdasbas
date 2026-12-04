@@ -9,7 +9,7 @@ I enjoy learning by building practical projects from scratch — exploring web d
 
 | Project | Description | Highlights |
 | --- | --- | --- |
-| **[FistOfPixel](https://github.com/abdullahfarukdasbas/FistOfPixel)** · [Play Live](https://abdullahfarukdasbas.github.io/FistOfPixel/) | Pixel-art beat 'em up browser game in vanilla JS + HTML5 Canvas | Zero dependencies, code-generated sprites & chiptune audio, automated QA/fuzz testing, CI |
+| **[FistOfPixel](https://github.com/abdullahfarukdasbas/FistOfPixel)** · [Play Live](https://abdullahfarukdasbas.github.io/FistOfPixel/?lang=en) | Pixel-art beat 'em up browser game in vanilla JS + HTML5 Canvas | Zero dependencies, code-generated sprites & chiptune audio, automated QA/fuzz testing, CI |
 | **[Spor Defteri](https://github.com/abdullahfarukdasbas/spor_defteri)** · [Live App](https://abdullahfarukdasbas.github.io/spor_defteri/) | Mobile-first, offline-capable workout tracker PWA | Zero dependencies, `stale-while-revalidate` Service Worker, custom SDK-free Supabase LWW cloud sync |
 
 ---
